@@ -1,2 +1,2 @@
 pyxnat==1.2.1.0.post3
-pytest==5.3.5
+pytest==9.0.3
